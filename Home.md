@@ -1,1 +1,4 @@
-Welcome to the devcontainer wiki!
+# Welcome to the devcontainer wiki!
+
+# Checklist
+- [ ] Dockerfile
